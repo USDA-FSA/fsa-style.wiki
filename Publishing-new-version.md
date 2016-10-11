@@ -1,4 +1,7 @@
 1. Bump semver number in `package.json`
+1. Edit references to version number:
+  1. [README.md](https://github.com/USDA-FSA/fsa-style/blob/master/README.md)
+  1. https://github.com/USDA-FSA/fsa-design-system/blob/gh-pages/getting-started/index.md
 1. Merge to `master` (from `developer`)
 1. `npm run deploy` Deploys dist to gh-pages
   * Validate at http://usda-fsa.github.io/fsa-style/
