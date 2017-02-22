@@ -5,7 +5,7 @@
   1. https://github.com/USDA-FSA/fsa-design-system/blob/gh-pages/getting-started/index.md
 1. Merge to `master` (from `develop`)
 1. `npm run deploy` Deploys dist to gh-pages
-  * Validate at http://usda-fsa.github.io/fsa-style/
+  * Validate at http://usda-fsa.github.io/fsa-style/ (might take more than a handful of minutes).
 1. `grunt compress` Create a new ZIP of dist directory
 1. [Draft a new Release](https://github.com/USDA-FSA/fsa-style/releases)
   1. Tag and title are identical, e.g. "0.2.7" (note, *not* "v0.2.7)
