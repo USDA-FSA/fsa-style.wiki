@@ -6,11 +6,11 @@
 1. Merge to `master` (from `develop`)
 1. `npm run deploy` Deploys dist to gh-pages
     * Validate at http://usda-fsa.github.io/fsa-style/ (might take more than a handful of minutes).
-1. `grunt compress` Create a new ZIP of dist directory
+1. `grunt compress` - creates a versioned ZIP of dist in `/published/` (which is not committed)
 1. [Draft a new Release](https://github.com/USDA-FSA/fsa-style/releases)
     1. Tag and title are identical, e.g. "0.2.7" (note, *not* "v0.2.7)
     1. Add Release Notes
-    1. Attach ZIP
+    1. Attach ZIP (from `/published/`)
     1. Publish Release
 1. `npm publish`
     * Validate at https://www.npmjs.com/package/fsa-style
