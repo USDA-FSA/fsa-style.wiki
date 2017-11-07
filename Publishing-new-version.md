@@ -6,6 +6,7 @@
 1. Commit those changes and push `develop`
 1. Merge to `master` (from `develop`)
 1. Create tag from `master` to `x.x.x`
+1. Push new tag to origin
 1. `npm run deploy` Deploys dist to gh-pages
     * Validate at http://usda-fsa.github.io/fsa-style/ (might take more than a handful of minutes).
 1. `grunt compress` - creates a versioned ZIP of dist in `/published/` (which is not committed)
