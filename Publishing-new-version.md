@@ -9,6 +9,7 @@
 1. Push new tag to origin
 1. `npm run deploy` Deploys dist to gh-pages
     * May need to use GitBash or GitShell to perform do to association with ssh key.
+        * https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account
     * Validate at http://usda-fsa.github.io/fsa-style/ (might take more than a handful of minutes).
 1. `grunt compress` - creates a versioned ZIP of dist in `/published/` (which is not committed)
 1. [Draft a new Release](https://github.com/USDA-FSA/fsa-style/releases)
