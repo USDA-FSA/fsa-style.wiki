@@ -4,11 +4,16 @@
     - [ ] [README.md](https://github.com/USDA-FSA/fsa-style/blob/master/README.md)
     - [ ] https://github.com/USDA-FSA/fsa-design-system/blob/gh-pages/getting-started/index.md
 - [ ] Commit those changes and push `develop`
+- [ ] Test, test, test.
 - [ ] Merge to `master` (from `develop`)
+  - [ ] Prune branches (local and remote)
+  - [ ] Switch to `master`
+- [ ] Push `master`
 - [ ] Create tag from `master` to `x.x.x`
-- [ ] Push new tag to origin
+- [ ] Push new tag to origin (`git push origin [tag_name]`)
+- [ ] One last `grunt` to test build and validate.
 - [ ] `npm run deploy` Deploys dist to gh-pages
-    - [ ] May need to use GitBash or GitShell to perform do to association with ssh key.
+    - [ ] May need to use GitBash or GitShell to perform due to association with ssh key.
         * https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account
     - [ ] Validate at http://usda-fsa.github.io/fsa-style/ (might take more than a handful of minutes).
 - [ ] `grunt compress` - creates a versioned ZIP of dist in `/published/` (which is not committed)
@@ -19,5 +24,4 @@
     - [ ] Publish Release
 - [ ] `npm publish`
     - [ ] Validate at https://www.npmjs.com/package/fsa-style
-- [ ] Update fsa-design-system to new version (https://github.com/USDA-FSA/fsa-design-system/issues/151)
-- [ ] Prune remote origin branches
+- [ ] Update fsa-design-system to new version
