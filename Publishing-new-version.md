@@ -5,12 +5,12 @@
 - [ ] Commit those changes and push `develop`
     - [ ] Test, test, test.
 - [ ] Merge to `master` (from `develop`)
-  - [ ] Prune branches (local and remote)
   - [ ] Switch to `master`
+  - [ ] Prune branches (local and remote)
 - [ ] Push `master`
-- [ ] Create tag from `master` to `x.x.x`
-- [ ] Push new tag to origin (`git push origin [tag_name]`)
 - [ ] One last `grunt` to test build and validate.
+- [ ] Create tag from `master` to `x.x.x`
+    - [ ] Push new tag to origin (`git push origin [tag_name]`)
 - [ ] `npm run deploy` Deploys dist to gh-pages
     - [ ] May need to use GitBash or GitShell to perform due to association with ssh key.
         * https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account
