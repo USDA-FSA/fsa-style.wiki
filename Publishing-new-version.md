@@ -17,9 +17,10 @@
     - [ ] Validate at http://usda-fsa.github.io/fsa-style/ (might take more than a handful of minutes).
 - [ ] `grunt compress` - creates a versioned ZIP of dist in `/published/` (which is not committed)
 - [ ] [Draft a new Release](https://github.com/USDA-FSA/fsa-style/releases)
+    - [ ] Attach ZIP (from `/published/`)
     - [ ] Tag and title are identical, e.g. "0.2.7" (note, *not* "v0.2.7")
     - [ ] Add Release Notes. Example: [Release 2.2.0](https://github.com/USDA-FSA/fsa-style/releases/tag/2.2.0).
-    - [ ] Attach ZIP (from `/published/`)
+        - [ ] **Alternately**: log `fsa-style` [Issue](https://github.com/USDA-FSA/fsa-style/issues/new) to author Release Notes.
     - [ ] Publish Release
 - [ ] `npm publish`
     - [ ] Validate at https://www.npmjs.com/package/fsa-style
